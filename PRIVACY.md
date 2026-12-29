@@ -17,12 +17,14 @@ Attraverso l'app ognuno vede solo i propri dati. Chi amministra il progetto Fire
 Le conversazioni, la rubrica e la chiave della voce Google (cifrata). Anche la chiave di Claude, se non hai un account o se scegli di non salvarla online.
 
 ## Servizi contattati dall'app
+- **"Hey Jarvis"** viene riconosciuto sul telefono, solo con l'app visibile: quell'audio non viene salvato né inviato. Si spegne da Setup, Voce.
 - **Riconoscimento vocale del telefono**, di solito quello di Google: riceve l'audio mentre parli con Jarvis.
 - **Anthropic (Claude)**, solo per le domande libere e con la tua chiave: riceve la domanda, gli ultimi messaggi, nome, città, data, meteo, impegni, stato della musica e batteria.
 - **Google Text-to-Speech**, solo se attivi la voce naturale: riceve il testo da leggere.
 - **Open-Meteo**: riceve la città.
 - **GitHub**: per cercare le versioni nuove.
-- **Google Maps, Waze e Spotify**: ricevono la destinazione o il brano quando li apri dall'app.
+- **Spotify**: per scaricare la copertina del brano che stai ascoltando.
+- **Le app di navigazione, musica e telefono che scegli**: ricevono la destinazione, il brano o il numero quando le apri da NebulaDrive.
 
 ## Eliminare i dati
 Setup, Account, **Elimina account** cancella subito l'account, il profilo e la chiave salvati online. Per togliere i dati dal telefono disinstalla l'app.
