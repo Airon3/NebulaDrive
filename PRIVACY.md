@@ -8,7 +8,7 @@ Impostazioni, impegni, indirizzi e conversazioni restano sul telefono.
 ## Con l'account (facoltativo)
 Servono a ritrovare il profilo su un altro dispositivo e sono conservati con Firebase, un servizio di Google:
 - l'email e i dati tecnici dell'accesso. La password la gestisce Firebase: chi sviluppa l'app non può leggerla;
-- il profilo: nome, città, indirizzi di casa e lavoro, impegni, routine e aspetto dell'app;
+- il profilo: nome, città, indirizzi di casa e lavoro, impegni scritti dentro Mizar Auto, routine e aspetto dell'app;
 - le tue chiavi personali di Claude e, se la usi, di ElevenLabs, per ritrovarle su un altro telefono. Puoi evitarlo spegnendo **Chiavi nel mio account** in Setup, Account.
 
 Attraverso l'app ognuno vede solo i propri dati. Chi amministra il progetto Firebase può però tecnicamente accedervi, chiavi comprese: usa chiavi create apposta per questa app, con un limite di spesa. Puoi annullarle in ogni momento su platform.claude.com ed elevenlabs.io.
@@ -21,6 +21,7 @@ Le conversazioni, la rubrica e la chiave della voce Google (cifrata). Anche le c
 - **Riconoscimento vocale del telefono**, di solito quello di Google: riceve l'audio mentre parli con Mizar.
 - **Anthropic (Claude)**, solo per le domande libere e con la tua chiave: riceve la domanda, gli ultimi messaggi, nome, città in cui ti trovi (o quella del profilo), data, meteo, impegni, stato della musica e batteria.
 - **ElevenLabs** o **Google Text-to-Speech**, solo se attivi una delle loro voci con la tua chiave: ricevono il testo da leggere.
+- **Calendario del telefono** (facoltativo): l'app legge i prossimi impegni per mostrarli e leggerteli. Non li modifica, non li salva nell'account e li manda solo a Claude quando fai una domanda libera. Quelli nuovi li salvi tu nell'app di calendario che hai scelto.
 - **Posizione approssimativa** (facoltativa): solo con l'app aperta, per il meteo di dove sei. Non viene salvata né messa nell'account. Si spegne da Setup, Conducente.
 - **Open-Meteo**: riceve la città oppure la posizione approssimativa. Il nome del posto lo trova il servizio di Android, di solito di Google.
 - **GitHub**: per cercare le versioni nuove.
