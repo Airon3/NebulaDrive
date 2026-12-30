@@ -19,9 +19,10 @@ Le conversazioni, la rubrica e la chiave della voce Google (cifrata). Anche le c
 ## Servizi contattati dall'app
 - **"Ehi Mizar"** viene riconosciuto sul telefono, solo con l'app visibile: quell'audio non viene salvato né inviato. Se registri la tua chiamata, sul telefono resta solo un'impronta numerica della frase, mai l'audio: la cancelli con Ricomincia o uscendo dall'account. Si spegne da Setup, Voce.
 - **Riconoscimento vocale del telefono**, di solito quello di Google: riceve l'audio mentre parli con Mizar.
-- **Anthropic (Claude)**, solo per le domande libere e con la tua chiave: riceve la domanda, gli ultimi messaggi, nome, città, data, meteo, impegni, stato della musica e batteria.
+- **Anthropic (Claude)**, solo per le domande libere e con la tua chiave: riceve la domanda, gli ultimi messaggi, nome, città in cui ti trovi (o quella del profilo), data, meteo, impegni, stato della musica e batteria.
 - **ElevenLabs** o **Google Text-to-Speech**, solo se attivi una delle loro voci con la tua chiave: ricevono il testo da leggere.
-- **Open-Meteo**: riceve la città.
+- **Posizione approssimativa** (facoltativa): solo con l'app aperta, per il meteo di dove sei. Non viene salvata né messa nell'account. Si spegne da Setup, Conducente.
+- **Open-Meteo**: riceve la città oppure la posizione approssimativa. Il nome del posto lo trova il servizio di Android, di solito di Google.
 - **GitHub**: per cercare le versioni nuove.
 - **Spotify**: per scaricare la copertina del brano che stai ascoltando.
 - **Le app di navigazione, musica e telefono che scegli**: ricevono la destinazione, il brano o il numero quando le apri da Mizar Auto.
