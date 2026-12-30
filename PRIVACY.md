@@ -1,6 +1,6 @@
-# Privacy di NebulaDrive
+# Privacy di Mizar Auto
 
-Aggiornata al 29 dicembre 2026. NebulaDrive è un progetto personale, senza pubblicità e senza statistiche d'uso.
+Aggiornata al 30 dicembre 2026. Mizar Auto (prima NebulaDrive) è un progetto personale, senza pubblicità e senza statistiche d'uso.
 
 ## Senza account
 Impostazioni, impegni, indirizzi e conversazioni restano sul telefono.
@@ -9,28 +9,28 @@ Impostazioni, impegni, indirizzi e conversazioni restano sul telefono.
 Servono a ritrovare il profilo su un altro dispositivo e sono conservati con Firebase, un servizio di Google:
 - l'email e i dati tecnici dell'accesso. La password la gestisce Firebase: chi sviluppa l'app non può leggerla;
 - il profilo: nome, città, indirizzi di casa e lavoro, impegni, routine e aspetto dell'app;
-- la tua chiave personale di Claude, per ritrovarla su un altro telefono. Puoi evitarlo spegnendo **Chiave nel mio account** in Setup, Account.
+- le tue chiavi personali di Claude e, se la usi, di ElevenLabs, per ritrovarle su un altro telefono. Puoi evitarlo spegnendo **Chiavi nel mio account** in Setup, Account.
 
-Attraverso l'app ognuno vede solo i propri dati. Chi amministra il progetto Firebase può però tecnicamente accedervi, chiave di Claude compresa: usa una chiave creata apposta per NebulaDrive, con un limite di spesa. Puoi annullarla in ogni momento su platform.claude.com.
+Attraverso l'app ognuno vede solo i propri dati. Chi amministra il progetto Firebase può però tecnicamente accedervi, chiavi comprese: usa chiavi create apposta per questa app, con un limite di spesa. Puoi annullarle in ogni momento su platform.claude.com ed elevenlabs.io.
 
 ## Cosa resta sempre e solo sul telefono
-Le conversazioni, la rubrica e la chiave della voce Google (cifrata). Anche la chiave di Claude, se non hai un account o se scegli di non salvarla online.
+Le conversazioni, la rubrica e la chiave della voce Google (cifrata). Anche le chiavi di Claude ed ElevenLabs, se non hai un account o se scegli di non salvarle online.
 
 ## Servizi contattati dall'app
-- **"Hey Jarvis"** viene riconosciuto sul telefono, solo con l'app visibile: quell'audio non viene salvato né inviato. Se registri la tua chiamata, sul telefono resta solo un'impronta numerica della frase, mai l'audio: la cancelli con Ricomincia o uscendo dall'account. Si spegne da Setup, Voce.
-- **Riconoscimento vocale del telefono**, di solito quello di Google: riceve l'audio mentre parli con Jarvis.
+- **"Ehi Mizar"** viene riconosciuto sul telefono, solo con l'app visibile: quell'audio non viene salvato né inviato. Se registri la tua chiamata, sul telefono resta solo un'impronta numerica della frase, mai l'audio: la cancelli con Ricomincia o uscendo dall'account. Si spegne da Setup, Voce.
+- **Riconoscimento vocale del telefono**, di solito quello di Google: riceve l'audio mentre parli con Mizar.
 - **Anthropic (Claude)**, solo per le domande libere e con la tua chiave: riceve la domanda, gli ultimi messaggi, nome, città, data, meteo, impegni, stato della musica e batteria.
-- **Google Text-to-Speech**, solo se attivi la voce naturale: riceve il testo da leggere.
+- **ElevenLabs** o **Google Text-to-Speech**, solo se attivi una delle loro voci con la tua chiave: ricevono il testo da leggere.
 - **Open-Meteo**: riceve la città.
 - **GitHub**: per cercare le versioni nuove.
 - **Spotify**: per scaricare la copertina del brano che stai ascoltando.
-- **Le app di navigazione, musica e telefono che scegli**: ricevono la destinazione, il brano o il numero quando le apri da NebulaDrive.
+- **Le app di navigazione, musica e telefono che scegli**: ricevono la destinazione, il brano o il numero quando le apri da Mizar Auto.
 
 ## App dentro i widget (facoltativo, spento di base)
 Con Shizuku l'app può aprire la mappa e la musica in un riquadro e inoltrare i tuoi tocchi. Può anche regolare il volume della musica. Non legge e non salva ciò che mostrano.
 
 ## Eliminare i dati
-Setup, Account, **Elimina account** cancella subito l'account, il profilo e la chiave salvati online. Per togliere i dati dal telefono disinstalla l'app.
+Setup, Account, **Elimina account** cancella subito l'account, il profilo e le chiavi salvati online. Per togliere i dati dal telefono disinstalla l'app.
 
 ## Contatti
 Per domande o richieste sui tuoi dati apri una segnalazione nella pagina GitHub di questo progetto, senza scriverci dati personali: è pubblica.
