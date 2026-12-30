@@ -27,7 +27,7 @@ Le conversazioni, la rubrica e la chiave della voce Google (cifrata). Anche la c
 - **Le app di navigazione, musica e telefono che scegli**: ricevono la destinazione, il brano o il numero quando le apri da NebulaDrive.
 
 ## App dentro i widget (facoltativo, spento di base)
-Con Shizuku l'app può aprire la mappa in un riquadro e inoltrarle i tuoi tocchi. Non legge e non salva ciò che la mappa mostra.
+Con Shizuku l'app può aprire la mappa e la musica in un riquadro e inoltrare i tuoi tocchi. Non legge e non salva ciò che mostrano.
 
 ## Eliminare i dati
 Setup, Account, **Elimina account** cancella subito l'account, il profilo e la chiave salvati online. Per togliere i dati dal telefono disinstalla l'app.
